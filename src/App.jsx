@@ -1,8 +1,8 @@
 import { useState } from "react";
 
 import Highlighter from "./components/Highlighter";
-import PDFViewer from "./components/pdfviewer";
-import Analysis from "./components/analysis";
+import PDFViewer from "./components/PDFViewer";
+import Analysis from "./components/Analysis";
 import "./App.css";
 
 
